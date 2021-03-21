@@ -6,11 +6,11 @@ Each team must sign up for 2 meeting slots before the PWOSPF Interoperability Te
 
 April 14th:
 
-8:30 - 8:45 AM:
-8:45 - 9:00 AM:
-9:00 - 9:15 AM:
-9:15 - 9:30 AM:
-9:30 - 9:45 AM:
+8:30 - 8:45 AM: (add your team name here) 
+8:45 - 9:00 AM:  
+9:00 - 9:15 AM:  
+9:15 - 9:30 AM:  
+9:30 - 9:45 AM:  
 
 ***
 
