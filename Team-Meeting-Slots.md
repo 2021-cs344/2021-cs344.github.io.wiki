@@ -9,7 +9,7 @@ April 14th:
 8:30 - 8:45 AM: Serhat & Sundararajan  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM: Thea & Nathan
 
 ***
@@ -19,7 +19,7 @@ April 26th:
 8:30 - 8:45 AM: Serhat & Sundararajan  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM: Thea & Nathan
 
 ***
@@ -45,7 +45,7 @@ May 5th:
 8:30 - 8:45 AM: Serhat & Sundararajan  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM: Thea & Nathan 
 
 ***
@@ -65,7 +65,7 @@ May 12th :
 8:30 - 8:45 AM:  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM:  
 
 ***
@@ -75,7 +75,7 @@ May 19th :
 8:30 - 8:45 AM: Serhat & Sundararajan  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM:  
 
 ***
@@ -95,5 +95,5 @@ May 26th :
 8:30 - 8:45 AM:  
 8:45 - 9:00 AM:  
 9:00 - 9:15 AM:  
-9:15 - 9:30 AM:  
+9:15 - 9:30 AM: Gina & Wil
 9:30 - 9:45 AM:  
